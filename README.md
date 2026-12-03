@@ -12,7 +12,7 @@ Midnight elote toast: one thick slice of white bread, four pantry things only â€
 node --experimental-strip-types main.ts
 ```
 
-Writes the recipe (571 characters, inside the 600-character gate) to `/output/entry.txt`.
+Writes the recipe (592 characters, inside the 600-character gate) to `/output/entry.txt`.
 
 ---
 
